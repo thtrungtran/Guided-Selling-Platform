@@ -1,2 +1,63 @@
-# Guided-Selling-Platform
-Dự án hệ thống thông tin (phần mềm) của 3 sinh viên trường Đại học Bách khoa - ĐHQG-HCM (HCMUT)
+# Guided Selling Platform
+
+Dự án hệ thống thông tin (phần mềm) của 3 sinh viên trường Đại học Bách khoa - ĐHQG-HCM (HCMUT)  
+Bản demo cục bộ cho đồ án 1 tín chỉ. Python 3.11 trở lên, FastAPI, SQLite. Giao diện HTML/CSS/JS dùng để nghiệm thu luồng. Swagger UI ở /docs.
+
+```text
+Make sure you work in BRANCHES:
+-git checkout -b your-new-branch-name 
+PULL before PUSH
+ENSURE commit messages are CLEAR - so we know what you’ve done
+DO NOT approve pull requests on your own - we have to discuss as a team before merging it to main 
+DO NOT mess up git conflicts (meaning do not delete or alter someone else’s code without permission)
+No REBASE
+```
+
+# Thành viên A viết (Trần Thành Trung - thtrungtran)
+## Khởi động
+### Lưu ý: đoạn dưới này chỉ dành cho MacOS
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+export SHOP_JWT_SECRET="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
+python create_admin.py admin@example.test
+uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+### Chạy cho Win (tham khảo)
+```bash
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+$env:SHOP_JWT_SECRET = (python -c "import secrets; print(secrets.token_urlsafe(48))")
+python create_admin.py admin@example.test
+python -m uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+Trong PowerShell, dùng `.venv\Scripts\Activate.ps1` và đặt biến bằng `$env:SHOP_JWT_SECRET = (python -c "import secrets; print(secrets.token_urlsafe(48))")`. Dùng email quản trị riêng và nhập mật khẩu khi lệnh yêu cầu. SQLite tự tạo `shop.db` và ba sản phẩm mẫu lần đầu chạy. Có thể chọn đường dẫn khác bằng `SHOP_DB` và khai báo origin frontend bằng `SHOP_CORS_ORIGINS` (mặc định hai địa chỉ Vite cổng 5173).
+
+Mở `http://127.0.0.1:8000`, đăng ký khách, thêm sản phẩm vào giỏ, đặt COD rồi giữ mã đơn. Đăng xuất, đăng nhập bằng tài khoản quản trị và đổi trạng thái đơn. Tra cứu lại bằng mã đơn. Swagger UI cũng có thể thử endpoint yêu cầu đăng nhập qua nút Authorize bằng access token trả về từ login.
+
+## Tích hợp với nhóm
+
+| Nhu cầu | Endpoint |
+| --- | --- |
+| B đăng ký, đăng nhập | `POST /api/auth/register`, `POST /api/auth/login` (email, password) |
+| B duyệt và tìm sản phẩm | `GET /api/categories`, `GET /api/products?q=...&category_id=...`, `GET /api/products/{product_id}` |
+| B đặt COD | `POST /api/orders`, Bearer JWT và payload bên dưới |
+| B tra cứu | `GET /api/orders/{order_code}`, chỉ trả mã, trạng thái, thời điểm tạo |
+| C dùng dữ liệu sản phẩm | Endpoint sản phẩm trả `id`, `price` (đồng), `stock`, `specs`, `tags` (mảng chuỗi) |
+| A quản trị sản phẩm | `GET/POST /api/admin/products`, `PUT/DELETE /api/admin/products/{product_id}` |
+| A xử lý đơn | `GET /api/admin/orders`, `PATCH /api/admin/orders/{order_code}/status` |
+
+```json
+{
+  "recipient": "Khách Demo",
+  "phone": "0901234567",
+  "address": "12 Đường Mẫu, Quận 1",
+  "items": [{"product_id": 1, "quantity": 1}]
+}
+```
+
+Đăng ký công khai luôn tạo vai trò customer. Khi đặt hàng, server tự đọc đơn giá và trừ tồn trong cùng giao dịch SQLite. Đơn đi từ `pending` sang `shipping` rồi `completed`. Có thể chuyển từ `pending` hoặc `shipping` sang `cancelled`, khi đó hàng được hoàn tồn một lần. DELETE sản phẩm ẩn khỏi danh mục để giữ lịch sử đơn. Giỏ hàng demo lưu cục bộ trong trình duyệt. Giao diện React của nhóm và module tư vấn có thể tích hợp qua API ở trên.
