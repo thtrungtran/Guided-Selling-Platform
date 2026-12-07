@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #15312e;
+  background: #f3f7f5;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #143c35; color: white; }
+.shell { max-width: 68rem; margin: auto; padding: 1rem; }
+.top, nav, .inline, .actions { display: flex; flex-wrap: wrap; gap: .7rem 1rem; align-items: center; }
+.top { justify-content: space-between; }
+a { color: inherit; text-underline-offset: .2em; }
+.brand { font-weight: 700; text-decoration: none; }
+.brand span { font-weight: normal; color: #cce2da; }
+h1 { margin: .6rem 0 1rem; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+h2 { margin: 0 0 1rem; }
+h3 { margin-bottom: .65rem; }
+section, details { padding: 1.2rem; margin-bottom: 1.2rem; background: white; border: 1px solid #d6e3dd; border-radius: .65rem; }
+summary { cursor: pointer; font-weight: 700; }
+form { margin-top: .75rem; }
+label { display: grid; gap: .2rem; font-size: .9rem; margin-bottom: .6rem; }
+input, select, textarea, button { font: inherit; }
+input, select, textarea { width: 100%; max-width: 100%; border-radius: .35rem; padding: .48rem .6rem; border: 1px solid #869d93; color: inherit; background: white; }
+textarea { resize: vertical; min-height: 3rem; }
+button { border: 1px solid #1b5749; border-radius: .35rem; background: #1b5749; color: white; cursor: pointer; padding: .42rem .75rem; }
+button.secondary { background: white; color: #1b5749; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 3px solid #c16417; outline-offset: 2px; }
+.inline { align-items: end; margin-bottom: 1rem; }
+.inline label { margin-bottom: 0; }
+.cards, .columns { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.cards article { border: 1px solid #cbdad3; padding: .9rem; border-radius: .5rem; }
+.cards h3 { margin: 0; }
+.cards img { display: block; width: 100%; height: 9rem; object-fit: contain; }
+.cards p { margin: .45rem 0; }
+.line { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .7rem; padding: .6rem 0; border-bottom: 1px solid #e3ebe7; overflow-wrap: anywhere; }
+.line span { flex: 1 1 13rem; }
+.line input, .line select { width: auto; max-width: 100%; }
+.line input { width: 5rem; }
+.list { margin: .6rem 0; }
+#notice { padding: .65rem; border-left: 4px solid #ae4812; background: #fff5e9; }
+#placed, #tracked { overflow-wrap: anywhere; }
+[hidden] { display: none !important; }

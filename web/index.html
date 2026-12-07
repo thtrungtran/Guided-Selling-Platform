@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cửa hàng · Demo đồ án</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="shell top">
+    <a class="brand" href="/">Cửa hàng <span>· Demo đồ án</span></a>
+    <nav><a href="#catalog">Sản phẩm</a><a href="#checkout">Giỏ hàng</a><a href="#tracking">Tra cứu</a><a id="admin-link" href="#admin" hidden>Quản trị</a></nav>
+  </div>
+</header>
+<main class="shell">
+  <h1>Đặt hàng COD</h1>
+  <p id="notice" role="status" aria-live="polite" hidden></p>
+  <details id="account" open>
+    <summary>Tài khoản</summary>
+    <form id="auth">
+      <label>Email<input name="email" type="email" required autocomplete="username"></label>
+      <label>Mật khẩu<input name="password" type="password" minlength="8" maxlength="128" autocomplete="current-password" required></label>
+      <div class="actions"><button name="mode" value="login">Đăng nhập</button><button name="mode" value="register" class="secondary">Đăng ký</button></div>
+    </form>
+    <div id="session" hidden><span id="account-email"></span> <button id="logout" class="secondary">Đăng xuất</button></div>
+  </details>
+  <section id="catalog">
+    <h2>Sản phẩm</h2>
+    <form id="search" class="inline">
+      <label>Tên sản phẩm<input type="search" name="q"></label>
+      <label>Danh mục<select name="category_id"><option value="">Tất cả</option></select></label>
+      <button class="secondary">Tìm kiếm</button>
+    </form>
+    <div id="products" class="cards"></div>
+  </section>
+  <div class="columns">
+    <section id="checkout">
+      <h2>Giỏ hàng</h2>
+      <div id="cart"></div>
+      <p id="total"></p>
+      <form id="buy">
+        <label>Họ tên người nhận<input name="recipient" minlength="2" maxlength="100" required></label>
+        <label>Số điện thoại<input name="phone" type="tel" pattern="[+]?[0-9]{9,15}" required></label>
+        <label>Địa chỉ<textarea name="address" minlength="5" maxlength="250" required></textarea></label>
+        <button id="submit-order">Đặt hàng COD</button>
+      </form>
+      <p id="placed" aria-live="polite"></p>
+    </section>
+    <section id="tracking">
+      <h2>Tra cứu đơn hàng</h2>
+      <form id="track">
+        <label>Mã đơn hàng<input name="code" required></label>
+        <button class="secondary">Tra cứu</button>
+      </form>
+      <p id="tracked" aria-live="polite"></p>
+    </section>
+  </div>
+  <section id="admin" hidden>
+    <h2>Quản trị</h2>
+    <h3>Quản lý sản phẩm</h3>
+    <div id="admin-products" class="list"></div>
+    <form id="manage-product">
+      <div class="columns">
+        <label>Tên sản phẩm<input name="name" required maxlength="120"></label>
+        <label>Danh mục<select name="category_id" required></select></label>
+        <label>Giá (đồng)<input name="price" type="number" min="1" max="1000000000" required></label>
+        <label>Tồn kho<input name="stock" type="number" min="0" max="1000000" required></label>
+        <label>Thông số<input name="specs" maxlength="1000"></label>
+        <label>URL ảnh<input name="image_url" maxlength="500"></label>
+      </div>
+      <label>Nhãn, cách nhau bằng dấu phẩy<input name="tags"></label>
+      <label>Mô tả<textarea name="description" maxlength="2000"></textarea></label>
+      <div class="actions"><button id="save-product">Thêm sản phẩm</button><button type="button" id="reset-product" class="secondary">Xóa nội dung form</button></div>
+    </form>
+    <h3>Quản lý đơn hàng</h3>
+    <button id="reload-orders" class="secondary">Tải lại danh sách</button>
+    <div id="admin-orders" class="list"></div>
+  </section>
+</main>
+</body>
+</html>
