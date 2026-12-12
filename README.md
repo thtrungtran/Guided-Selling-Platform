@@ -21,7 +21,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
 export SHOP_JWT_SECRET="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
-python create_admin.py admin@example.test
+python3 create_admin.py admin@example.test
 uvicorn main:app --host 127.0.0.1 --port 8000
 ```
 
