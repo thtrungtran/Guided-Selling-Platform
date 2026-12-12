@@ -328,6 +328,43 @@ def admin_orders():
     with database() as conn:
         return [dict(row) for row in conn.execute("SELECT * FROM orders ORDER BY id DESC")]
 
+# Statics: Top sales, Revenue 
+@app.get("/api/admin/orders/stats", dependencies=admin_only)
+def admin_order_stats():
+    with database() as conn:
+        summary = conn.execute(
+            """
+            SELECT
+                COUNT(*) AS total_orders,
+                COALESCE(SUM(CASE
+                    WHEN status = 'completed' THEN total
+                    ELSE 0
+                END), 0) AS revenue
+            FROM orders
+            """
+        ).fetchone()
+
+        top_products = conn.execute(
+            """
+            SELECT
+                p.id AS product_id,
+                p.name AS product_name,
+                SUM(d.quantity) AS units_sold
+            FROM order_details AS d
+            JOIN orders AS o ON o.id = d.order_id
+            JOIN products AS p ON p.id = d.product_id
+            WHERE o.status = 'completed'
+            GROUP BY p.id, p.name
+            ORDER BY units_sold DESC, p.id ASC
+            LIMIT 5
+            """
+        ).fetchall()
+
+    return {
+        "total_orders": summary["total_orders"],
+        "revenue": summary["revenue"],
+        "top_products": [dict(product) for product in top_products],
+    }
 
 @app.patch("/api/admin/orders/{order_code}/status", dependencies=admin_only)
 def update_status(order_code: str, payload: StatusInput):
