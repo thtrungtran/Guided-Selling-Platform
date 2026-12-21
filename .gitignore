@@ -1,5 +1,15 @@
+# Backend
 __pycache__/
 .venv/
 *.db
 *.db-*
 .env
+
+# Frontend
+node_modules/
+dist/
+.env.local
+*.log
+
+# macOS
+.DS_Store
