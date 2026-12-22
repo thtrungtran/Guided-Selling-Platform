@@ -10,6 +10,7 @@ node_modules/
 dist/
 .env.local
 *.log
+.vite/
 
 # macOS
 .DS_Store
