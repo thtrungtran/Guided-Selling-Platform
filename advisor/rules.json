@@ -1,0 +1,152 @@
+{
+  "_ghi_chu": "Luật tư vấn của Phần C. Nhãn chuẩn theo bộ nhãn nhóm đã chốt (Phần B gửi, dùng DẤU GẠCH NGANG: hoc-tap). Nhãn cũ trong seed của A (gon-nhe, thiet-ke) và nhãn gạch dưới (hoc_tap) tự được đổi sang nhãn chuẩn. Sửa file này để đổi nhãn, mốc giá, trọng số; cần khởi động lại backend.",
+  "category": "Laptop",
+  "excluded_tags": [
+    "phu-kien"
+  ],
+  "max_items": 3,
+  "threshold": 40,
+  "weights": {
+    "need": 3,
+    "priority": 2,
+    "keyword": 1
+  },
+  "needs": [
+    {
+      "id": "hoc-tap",
+      "label": "Học tập"
+    },
+    {
+      "id": "van-phong",
+      "label": "Văn phòng"
+    },
+    {
+      "id": "gaming",
+      "label": "Chơi game"
+    },
+    {
+      "id": "do-hoa",
+      "label": "Đồ họa"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "pin-trau",
+      "label": "Pin trâu"
+    },
+    {
+      "id": "mong-nhe",
+      "label": "Mỏng nhẹ"
+    },
+    {
+      "id": "hieu-nang",
+      "label": "Hiệu năng"
+    },
+    {
+      "id": "gia-tot",
+      "label": "Giá tốt"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "lt-15m",
+      "label": "Dưới 15 triệu",
+      "min": null,
+      "max": 15000000,
+      "max_open": true
+    },
+    {
+      "id": "15-25m",
+      "label": "15 – 25 triệu",
+      "min": 15000000,
+      "max": 25000000
+    },
+    {
+      "id": "gt-25m",
+      "label": "Trên 25 triệu",
+      "min": 25000000,
+      "min_open": true,
+      "max": null
+    }
+  ],
+  "aliases": {
+    "gon-nhe": "mong-nhe",
+    "thiet-ke": "do-hoa"
+  },
+  "synonyms": {
+    "hoc-tap": [
+      "sinh viên",
+      "học sinh",
+      "đi học",
+      "học online",
+      "học trực tuyến",
+      "làm bài tập",
+      "học tập"
+    ],
+    "van-phong": [
+      "văn phòng",
+      "đi làm",
+      "công việc",
+      "excel",
+      "word",
+      "kế toán",
+      "họp online"
+    ],
+    "gaming": [
+      "chơi game",
+      "game",
+      "gaming",
+      "game thủ",
+      "fps",
+      "liên minh"
+    ],
+    "do-hoa": [
+      "thiết kế",
+      "đồ họa",
+      "photoshop",
+      "illustrator",
+      "premiere",
+      "dựng video",
+      "render",
+      "vẽ"
+    ],
+    "pin-trau": [
+      "pin trâu",
+      "pin lâu",
+      "pin tốt",
+      "dùng lâu",
+      "đi nhiều",
+      "ít sạc"
+    ],
+    "mong-nhe": [
+      "mỏng nhẹ",
+      "nhẹ",
+      "gọn",
+      "mang theo",
+      "di chuyển nhiều",
+      "bỏ balo"
+    ],
+    "hieu-nang": [
+      "hiệu năng",
+      "mạnh",
+      "cấu hình cao",
+      "chạy nặng",
+      "mượt",
+      "cấu hình mạnh",
+      "lập trình",
+      "code",
+      "coding",
+      "dev",
+      "lập trình viên",
+      "phát triển phần mềm"
+    ],
+    "gia-tot": [
+      "giá tốt",
+      "giá rẻ",
+      "rẻ",
+      "tiết kiệm",
+      "bình dân",
+      "tầm thấp"
+    ]
+  }
+}

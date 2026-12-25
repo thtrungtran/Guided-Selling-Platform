@@ -1,0 +1,382 @@
+{
+ "_ghi_chu": "Dữ liệu MINH HỌA tự soạn để demo và kiểm thử Phần C (giá, thông số không phải số liệu thị trường). Nạp bằng: python -m advisor.seed_mock",
+ "products": [
+  {
+   "category": "Laptop",
+   "name": "Acer Aspire 3 A315",
+   "description": "Acer Aspire 3 A315 - RAM 8 GB, SSD 512 GB, màn 15.6 inch",
+   "specs": "RAM 8 GB, SSD 512 GB, màn 15.6 inch",
+   "image_url": "",
+   "price": 10990000,
+   "stock": 14,
+   "tags": [
+    "hoc-tap",
+    "van-phong",
+    "gia-tot"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "ASUS Vivobook Go 15",
+   "description": "ASUS Vivobook Go 15 - RAM 8 GB, SSD 512 GB, nặng 1.6 kg",
+   "specs": "RAM 8 GB, SSD 512 GB, nặng 1.6 kg",
+   "image_url": "",
+   "price": 11490000,
+   "stock": 10,
+   "tags": [
+    "hoc-tap",
+    "mong-nhe",
+    "gia-tot"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Lenovo IdeaPad Slim 3",
+   "description": "Lenovo IdeaPad Slim 3 - RAM 8 GB, SSD 512 GB, nặng 1.5 kg",
+   "specs": "RAM 8 GB, SSD 512 GB, nặng 1.5 kg",
+   "image_url": "",
+   "price": 12990000,
+   "stock": 9,
+   "tags": [
+    "hoc-tap",
+    "van-phong",
+    "mong-nhe"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "HP 15s-fq5",
+   "description": "HP 15s-fq5 - RAM 8 GB, SSD 512 GB, pin 41 Wh",
+   "specs": "RAM 8 GB, SSD 512 GB, pin 41 Wh",
+   "image_url": "",
+   "price": 13490000,
+   "stock": 7,
+   "tags": [
+    "van-phong",
+    "hoc-tap",
+    "pin-trau"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Dell Inspiron 15 3520",
+   "description": "Dell Inspiron 15 3520 - RAM 8 GB, SSD 512 GB, màn 15.6 inch",
+   "specs": "RAM 8 GB, SSD 512 GB, màn 15.6 inch",
+   "image_url": "",
+   "price": 14290000,
+   "stock": 6,
+   "tags": [
+    "van-phong",
+    "hoc-tap"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "MSI Modern 14",
+   "description": "MSI Modern 14 - RAM 16 GB, SSD 512 GB, nặng 1.4 kg",
+   "specs": "RAM 16 GB, SSD 512 GB, nặng 1.4 kg",
+   "image_url": "",
+   "price": 14990000,
+   "stock": 5,
+   "tags": [
+    "van-phong",
+    "mong-nhe",
+    "pin-trau"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Acer Nitro V 15 RTX 2050",
+   "description": "Acer Nitro V 15 RTX 2050 - RAM 16 GB, SSD 512 GB, card rời RTX 2050",
+   "specs": "RAM 16 GB, SSD 512 GB, card rời RTX 2050",
+   "image_url": "",
+   "price": 14900000,
+   "stock": 4,
+   "tags": [
+    "gaming",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Lenovo ThinkBook 14 Gen 6",
+   "description": "Lenovo ThinkBook 14 Gen 6 - RAM 16 GB, SSD 512 GB, nặng 1.4 kg",
+   "specs": "RAM 16 GB, SSD 512 GB, nặng 1.4 kg",
+   "image_url": "",
+   "price": 15000000,
+   "stock": 8,
+   "tags": [
+    "van-phong",
+    "pin-trau",
+    "mong-nhe"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Acer Swift Go 14",
+   "description": "Acer Swift Go 14 - RAM 16 GB, SSD 512 GB, màn OLED 14 inch",
+   "specs": "RAM 16 GB, SSD 512 GB, màn OLED 14 inch",
+   "image_url": "",
+   "price": 17990000,
+   "stock": 6,
+   "tags": [
+    "van-phong",
+    "mong-nhe",
+    "pin-trau",
+    "hoc-tap"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "HP Pavilion 15 Plus",
+   "description": "HP Pavilion 15 Plus - RAM 16 GB, SSD 512 GB, màn 15.6 inch",
+   "specs": "RAM 16 GB, SSD 512 GB, màn 15.6 inch",
+   "image_url": "",
+   "price": 18490000,
+   "stock": 5,
+   "tags": [
+    "hoc-tap",
+    "do-hoa",
+    "van-phong"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Dell Inspiron 16 Plus",
+   "description": "Dell Inspiron 16 Plus - RAM 16 GB, SSD 1 TB, màn 16 inch",
+   "specs": "RAM 16 GB, SSD 1 TB, màn 16 inch",
+   "image_url": "",
+   "price": 21490000,
+   "stock": 4,
+   "tags": [
+    "do-hoa",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "ASUS TUF Gaming F15",
+   "description": "ASUS TUF Gaming F15 - RAM 16 GB, SSD 512 GB, card rời RTX 4050",
+   "specs": "RAM 16 GB, SSD 512 GB, card rời RTX 4050",
+   "image_url": "",
+   "price": 22990000,
+   "stock": 5,
+   "tags": [
+    "gaming",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Lenovo Yoga Slim 7",
+   "description": "Lenovo Yoga Slim 7 - RAM 16 GB, SSD 512 GB, nặng 1.3 kg",
+   "specs": "RAM 16 GB, SSD 512 GB, nặng 1.3 kg",
+   "image_url": "",
+   "price": 23990000,
+   "stock": 3,
+   "tags": [
+    "mong-nhe",
+    "pin-trau",
+    "van-phong",
+    "do-hoa"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "MacBook Air 13 M2",
+   "description": "MacBook Air 13 M2 - RAM 8 GB, SSD 256 GB, pin dài",
+   "specs": "RAM 8 GB, SSD 256 GB, pin dài",
+   "image_url": "",
+   "price": 24990000,
+   "stock": 6,
+   "tags": [
+    "mong-nhe",
+    "pin-trau",
+    "hoc-tap",
+    "van-phong"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "MSI Katana 15",
+   "description": "MSI Katana 15 - RAM 16 GB, SSD 512 GB, card rời RTX 4060",
+   "specs": "RAM 16 GB, SSD 512 GB, card rời RTX 4060",
+   "image_url": "",
+   "price": 25000000,
+   "stock": 4,
+   "tags": [
+    "gaming",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "LG Gram 16",
+   "description": "LG Gram 16 - RAM 16 GB, SSD 512 GB, nặng 1.2 kg",
+   "specs": "RAM 16 GB, SSD 512 GB, nặng 1.2 kg",
+   "image_url": "",
+   "price": 31990000,
+   "stock": 3,
+   "tags": [
+    "mong-nhe",
+    "pin-trau",
+    "van-phong"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "ASUS ROG Strix G16",
+   "description": "ASUS ROG Strix G16 - RAM 16 GB, SSD 1 TB, card rời RTX 4070",
+   "specs": "RAM 16 GB, SSD 1 TB, card rời RTX 4070",
+   "image_url": "",
+   "price": 32990000,
+   "stock": 3,
+   "tags": [
+    "gaming",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Dell XPS 15",
+   "description": "Dell XPS 15 - RAM 32 GB, SSD 1 TB, màn 3.5K",
+   "specs": "RAM 32 GB, SSD 1 TB, màn 3.5K",
+   "image_url": "",
+   "price": 45990000,
+   "stock": 2,
+   "tags": [
+    "do-hoa",
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "MacBook Pro 14 M3 Pro",
+   "description": "MacBook Pro 14 M3 Pro - RAM 18 GB, SSD 512 GB, màn Liquid Retina XDR",
+   "specs": "RAM 18 GB, SSD 512 GB, màn Liquid Retina XDR",
+   "image_url": "",
+   "price": 49990000,
+   "stock": 2,
+   "tags": [
+    "do-hoa",
+    "hieu-nang",
+    "pin-trau"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Laptop thanh lý (hết hàng)",
+   "description": "Laptop thanh lý (hết hàng) - Hết hàng: không được xuất hiện trong gợi ý",
+   "specs": "Hết hàng: không được xuất hiện trong gợi ý",
+   "image_url": "",
+   "price": 7990000,
+   "stock": 0,
+   "tags": [
+    "hoc-tap",
+    "gia-tot"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Laptop ngừng kinh doanh",
+   "description": "Laptop ngừng kinh doanh - Đã ẩn: không được xuất hiện trong gợi ý",
+   "specs": "Đã ẩn: không được xuất hiện trong gợi ý",
+   "image_url": "",
+   "price": 19990000,
+   "stock": 5,
+   "tags": [
+    "gaming",
+    "hieu-nang"
+   ],
+   "active": 0
+  },
+  {
+   "category": "Laptop",
+   "name": "Laptop nhãn viết hoa",
+   "description": "Laptop nhãn viết hoa - Nhãn viết hoa, gạch dưới, thừa khoảng trắng: phải được chuẩn hóa",
+   "specs": "Nhãn viết hoa, gạch dưới, thừa khoảng trắng: phải được chuẩn hóa",
+   "image_url": "",
+   "price": 9990000,
+   "stock": 5,
+   "tags": [
+    "Hoc_Tap",
+    " Mong-Nhe ",
+    "GIA-TOT"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Laptop nhãn cũ",
+   "description": "Laptop nhãn cũ - Nhãn cũ của seed A (gon-nhe, thiet-ke): phải đổi sang mong-nhe, do-hoa",
+   "specs": "Nhãn cũ của seed A (gon-nhe, thiet-ke): phải đổi sang mong-nhe, do-hoa",
+   "image_url": "",
+   "price": 16500000,
+   "stock": 5,
+   "tags": [
+    "gon-nhe",
+    "thiet-ke"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Laptop",
+   "name": "Laptop chưa gắn nhãn",
+   "description": "Laptop chưa gắn nhãn - Không có nhãn: chỉ hiện khi khách chỉ chọn ngân sách",
+   "specs": "Không có nhãn: chỉ hiện khi khách chỉ chọn ngân sách",
+   "image_url": "",
+   "price": 13000000,
+   "stock": 5,
+   "tags": [
+    "hieu-nang"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Phụ kiện",
+   "name": "Tai nghe Bluetooth",
+   "description": "Tai nghe Bluetooth - Phụ kiện: không bao giờ được gợi ý như laptop",
+   "specs": "Phụ kiện: không bao giờ được gợi ý như laptop",
+   "image_url": "",
+   "price": 690000,
+   "stock": 30,
+   "tags": [
+    "phu-kien"
+   ],
+   "active": 1
+  },
+  {
+   "category": "Phụ kiện",
+   "name": "Balo chống sốc 15.6 inch",
+   "description": "Balo chống sốc 15.6 inch - Phụ kiện: không bao giờ được gợi ý như laptop",
+   "specs": "Phụ kiện: không bao giờ được gợi ý như laptop",
+   "image_url": "",
+   "price": 450000,
+   "stock": 40,
+   "tags": [
+    "phu-kien"
+   ],
+   "active": 1
+  }
+ ]
+}
