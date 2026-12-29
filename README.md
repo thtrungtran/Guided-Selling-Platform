@@ -122,3 +122,15 @@ Thư mục này dành riêng cho Thành viên C (`feature/advisor-system`) để
    addToCart(item, 1);
    ```
 4. Sử dụng `fixed bottom-5 right-5 z-50` để nổi trên Header (`z-40`).
+
+
+## Cách chạy tích hợp 3 phần A-B-C
+```text
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+export SHOP_JWT_SECRET="$(python -c 'import secrets; print(secrets.token_urlsafe(48))')"
+python3 create_admin.py admin@example.test
+python -m uvicorn app_c:app --host 127.0.0.1 --port 8000
+```
+
